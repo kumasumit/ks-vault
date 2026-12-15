@@ -1,3 +1,7 @@
+# 2026-12-16
+
+* **Update**: D53 pilot (KS-Suite `templates/workflows/`): `pr-check.yml` (ks-suite-check, unit tests, language files and the no-network check on ubuntu-24.04, job `gate` to be required), `merge-to-prod.yml` (a merge to `main` computes the release tag; a DRY RUN that pushes nothing until the repository variable `KS_HANDS_FREE_RELEASE` is `true`; needs the secret `KS_APPS_DISPATCH_TOKEN`) and a `notify-site` job in `release.yml`. `dev` is not retired yet. New empty `specs/issues.md` (ks-suite-check requires it).
+
 # 2026-11-27
 
 * **Update**: `ks-utility` moved to `v0.18.3`. `android-v1.4.4` was never released: its CI run could not download the Kotlin Gradle plugin for the ks-utility build (a passing failure; nothing had changed), and v0.18.3 came out before a re-run.
