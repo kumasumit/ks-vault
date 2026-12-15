@@ -17,3 +17,4 @@ okf_version: "0.2"
 
 * [Constraints](constraints.md) - The security constraints every change to KS Vault must keep.
 * [Dependencies](dependencies.md) - Third-party dependencies are kept to the minimum; the order of preference and what must be reported for each new one.
+* [Issues](issues.md) - The ledger of KS Vault's issues, each tied to the regression test that keeps it fixed.
